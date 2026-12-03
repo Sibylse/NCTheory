@@ -30,7 +30,7 @@ class LeNetEmbed(nn.Module):
 class LeNet(nn.Module):
     def __init__(self,embedding_dim, classifier,noRelu=False):
         super(LeNet, self).__init__()
-        self.embed = LeNetEmbed(embedding_dim=embedding_dim, noRelu)
+        self.embed = LeNetEmbed(embedding_dim=embedding_dim, noRelu=noRelu)
         self.classifier = classifier
 
     def forward(self, x):
